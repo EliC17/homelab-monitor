@@ -1,19 +1,7 @@
+Homelab Monitoring & Alerting Platform 
 
+A self-hosted infrastructure monitoring platform built for a Proxmox homelab. An async collector polls hosts on independent schedules, stores time-series metrics in PostgreSQL, evaluates alert rules against incoming data, and presents live status and history in a React dashboard. 
 
+Built as a portfolio project to practise backend architecture, concurrent I/O, data modelling, and containerised deployment. 
 
-
-TO RUN, docker compose up --build
-
-
-
-SEPERATE RUN, bash dev-up.sh in backend
-        npm run dev in frontend
-        source .venv/Scripts/activate then python main.py in collector
-
-        
-TO STOP, CTRL+C, bash dev-down.sh
-
-For testing once in .venv run these
-docker exec -it homelab-monitor-db-1 psql -U monitor -d monitor -c "CREATE DATABASE monitor_test;"
-DATABASE_URL=postgresql+psycopg://monitor:<your-actual-password>@localhost:5432/monitor_test alembic upgrade head
-pytest
+Stack: Python 3.12 · FastAPI · SQLAlchemy · Alembic · PostgreSQL 16 · React (Vite) · Recharts · Docker Compose

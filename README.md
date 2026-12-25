@@ -4,4 +4,4 @@ A self-hosted infrastructure monitoring platform built for a Proxmox homelab. An
 
 Built as a portfolio project to practise backend architecture, concurrent I/O, data modelling, and containerised deployment. 
 
-Stack: Python 3.12 · FastAPI · SQLAlchemy · Alembic · PostgreSQL 16 · React (Vite) · Recharts · Docker Compose
+Stack: Python 3.12 · FastAPI · SQLAlchemy · Alembic · PostgreSQL 16 · React (Vite) · Recharts · Docker Compose · nginx
